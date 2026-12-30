@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "ignatiliya.year-dots",
+  "name": "@name",
+  "version": "1.0.0",
+  "description": "@description",
+  "authors": [
+    "ignatiliya"
+  ],
+  "license": "MIT",
+  "tags": [
+    "widgets",
+    "year",
+    "heatmap",
+    "screen time"
+  ],
+  "serpantinum": ">=2.8.2",
+  "api": 1,
+  "icon": "󰃭",
+  "i18n": "i18n",
+  "main": "Main.qml",
+  "permissions": [
+    "exec"
+  ],
+  "programs": [
+    {
+      "name": "last",
+      "optional": true
+    },
+    {
+      "name": "serpantinum-core",
+      "optional": true
+    }
+  ],
+  "contributes": {
+    "widgets": [
+      {
+        "id": "year",
+        "name": "@name",
+        "icon": "󰃭",
+        "category": "time",
+        "defaultWidth": 720,
+        "defaultHeight": 170,
+        "defaultVariant": "card",
+        "variants": {
+          "card": {
+            "file": "CardFace.qml",
+            "label": "@card",
+            "icon": "1"
+          },
+          "bare": {
+            "file": "BareFace.qml",
+            "label": "@bare",
+            "icon": "2"
+          }
+        },
+        "settings": [
+          {
+            "key": "shape",
+            "type": "select",
+            "label": "@shape",
+            "default": "square",
+            "options": [
+              {
+                "value": "square",
+                "label": "@square"
+              },
+              {
+                "value": "dot",
+                "label": "@dot"
+              }
+            ]
+          },
+          {
+            "key": "tone",
+            "type": "select",
+            "label": "@tone",
+            "default": "accent",
+            "options": [
+              {
+                "value": "accent",
+                "label": "@accent"
+              },
+              {
+                "value": "green",
+                "label": "@green"
+              }
+            ]
+          },
+          {
+            "key": "rolling",
+            "type": "switch",
+            "label": "@rolling",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "settings": [
+      {
+        "key": "count",
+        "type": "select",
+        "label": "@count",
+        "description": "@count_hint",
+        "default": "on",
+        "options": [
+          {
+            "value": "on",
+            "label": "@count_on"
+          },
+          {
+            "value": "active",
+            "label": "@count_active"
+          }
+        ]
+      }
+    ]
+  },
+  "homepage": "https://github.com/ignatiliya1/serpantinum-year-dots"
+}
